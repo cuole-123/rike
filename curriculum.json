@@ -351,65 +351,70 @@
      "ref": "第 016 讲 克莱姆法则",
      "baseMin": 7,
      "vidMin": 23,
-     "diff": 1
+     "diff": 1,
+     "tip": "第 016 讲 7min，讲次/时长未核（待核）"
     },
     {
      "id": "gd-c2-02",
      "type": "example",
      "ref": "§2.5 例 1–3",
-     "baseMin": 17,
+     "baseMin": 20,
      "diff": 2,
-     "tip": "例3 套路：先算 |A| 定唯一解范围，再化增广矩阵"
+     "tip": "例 3 是重点：先算 |A|=3(a−1)b，唯一解要求 a≠1 且 b≠0；再分 a=1（b=1/2 无穷多，b≠1/2 无解）与 b=0（无解）讨论"
     },
     {
      "id": "gd-c2-03",
      "type": "exercise",
      "ref": "习题 2.5 第 1 题（判解）",
-     "baseMin": 8,
+     "baseMin": 6,
      "count": 1,
-     "diff": 1
+     "diff": 1,
+     "tip": "只问“有无解、有多少解”：算出 |A|=72≠0 即唯一解，不必把 x1,x2,x3 求出来"
     },
     {
      "id": "gd-c2-04",
      "type": "exercise",
      "ref": "习题 2.5 第 2 题（范德蒙德型）",
-     "baseMin": 6,
+     "baseMin": 7,
      "count": 1,
-     "diff": 2
+     "diff": 2,
+     "tip": "系数行列式是范德蒙德型：∏a_i·∏(a_j−a_i)≠0（a_i 两两不等且非零）→ 唯一解，别硬解方程"
     },
     {
      "id": "gd-c2-05",
      "type": "exercise",
      "ref": "习题 2.5 第 3 题（λ 有非零解）",
-     "baseMin": 8,
+     "baseMin": 10,
      "count": 1,
-     "diff": 2
+     "diff": 3,
+     "tip": "齐次有非零解 ⟺ |A(λ)|=0；按一行展开成 λ 的多项式后因式分解，别六项硬展开"
     },
     {
      "id": "gd-c2-06",
      "type": "exercise",
      "ref": "习题 2.5 第 4 题（a,b 有非零解）",
-     "baseMin": 6,
+     "baseMin": 8,
      "count": 1,
-     "diff": 2
+     "diff": 3,
+     "tip": "含 a、b 的 |A| 先按零最多的行/列展开，再对 a、b 因式分解；漏一个根就漏一组解"
     },
     {
      "id": "gd-c2-07",
      "type": "exercise",
      "ref": "习题 2.5 第 5 题（含参讨论）",
-     "baseMin": 11,
+     "baseMin": 13,
      "count": 1,
      "diff": 3,
-     "tip": "易漏：b=0 与 a=1 要分开"
+     "tip": "先算 |A| 定出例外值，再逐个把增广矩阵化成阶梯形判无解/无穷多；易漏：b=0 与 a=1 要分开"
     },
     {
      "id": "gd-c2-08",
      "type": "exercise",
      "ref": "习题 2.5 第 6 题（含参讨论）",
-     "baseMin": 12,
+     "baseMin": 14,
      "count": 1,
      "diff": 3,
-     "tip": "b=0 时有无穷多解，与第 5 题相反"
+     "tip": "同上但结论相反：b=0 时有无穷多解，别照抄第 5 题"
     }
    ]
   },
@@ -439,7 +444,8 @@
      "ref": "第 017 讲 3阶行列式几何意义、k阶子式、行列式按 k 行展开（一）",
      "baseMin": 8,
      "vidMin": 24,
-     "diff": 2
+     "diff": 2,
+     "tip": "第 017 讲 8min，讲次/时长未核（待核）"
     },
     {
      "id": "gd-c3-v02",
@@ -447,31 +453,34 @@
      "ref": "第 018 讲 行列式按 k 行展开（二）",
      "baseMin": 8,
      "vidMin": 23,
-     "diff": 2
+     "diff": 2,
+     "tip": "第 018 讲 8min，时长待核"
     },
     {
      "id": "gd-c3-01",
      "type": "note",
      "ref": "§2.6 讲义：Laplace 定理 + 推论 |A 0;C B|=|A||B|",
-     "baseMin": 19,
+     "baseMin": 30,
      "diff": 3,
-     "tip": "例1 的分块要带 (-1)^(kr) 符号；例3 用首末行同时展开"
+     "tip": "Laplace：按取定的 k 行分组求和，符号是 (−1)^{行标和+列标和}；例1 分块 |A 0;C B| 带 (−1)^{kr}，例3 首末行同时展开得递推"
     },
     {
      "id": "gd-c3-02",
      "type": "exercise",
      "ref": "习题2.6 第1题（5 阶分块）",
-     "baseMin": 8,
+     "baseMin": 10,
      "count": 1,
-     "diff": 2
+     "diff": 2,
+     "tip": "先数零块决定按哪 k 行展开（5 阶按 2 行 → 3 阶×2 阶），符号别丢；具体矩阵待核"
     },
     {
      "id": "gd-c3-03",
      "type": "exercise",
      "ref": "习题2.6 第2题（|A C;0 B|）",
-     "baseMin": 6,
+     "baseMin": 8,
      "count": 1,
-     "diff": 2
+     "diff": 2,
+     "tip": "若为 2n 阶主对角 a、反对角 b 型，直接套例 3 的递推先化成 D_n；题面待核"
     }
    ]
   },
@@ -549,7 +558,7 @@
    ]
   }
  ],
- "version": 11,
+ "version": 12,
  "defaults": {
   "dailyTarget": 300
  }
